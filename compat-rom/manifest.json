@@ -1,17 +1,17 @@
 {
   "generatedBy": "PC88Behavior",
-  "sourceCommit": "140c43f536c3b0a949f96c1924c59dc31ce2ed06",
+  "sourceCommit": "003c764315544b61d87fab7a6dc4e180c4d169a1",
   "license": "MIT",
   "files": [
     {
       "name": "N88.ROM",
       "size": 32768,
-      "sha256": "f47dccf8285a37f9516469bbeb2c0071a40467de89f98f7860a53703fd69f83d"
+      "sha256": "287d854ed2b6791fe488b1d3fe8a5d1d7e585bc430afa1eac940eb51bef25694"
     },
     {
       "name": "DISK.ROM",
       "size": 8192,
-      "sha256": "2b981bf19e337d3ee9f6e9e7cb451ce721e398651512542f6b98c80635cee448"
+      "sha256": "2ca102ca53c94c6d68cc1d4ee636f5dafb6a406ebda0e96329c0a8319d14828f"
     },
     {
       "name": "FONT.ROM",
@@ -61,7 +61,7 @@
     {
       "name": "entries.json",
       "size": 447,
-      "sha256": "6a17c554a28fbd1147ee84562c5d8f1c7e7ab14fa347c6c026a36777f98fe834"
+      "sha256": "8ae63e7f646e535acd74ff60d1c438d5890439ce6a996a11959cb1511cdac093"
     }
   ]
 }
